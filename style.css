@@ -1,0 +1,92 @@
+/* Step 3: Set The Color Scheme of the Website */
+
+:root {
+    --dark-chocolate: #3e2723;
+    --milk-chocolate: #5d4037;
+    --cream: #fff8e1;
+    --accent-orange: #ffab91; 
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cream);
+    color: var(--dark-chocolate);
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--dark-chocolate);
+    color: white;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent-orange);
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--milk-chocolate);
+    color: white;
+}
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.service{
+    background: white;
+    border: 2px solid var(--milk-chocolate);
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--dark-chocolate);
+    color: white;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .services-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
